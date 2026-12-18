@@ -1,4 +1,4 @@
-# 📊 Customer Churn Analysis | Data Analytics Project (Python)
+# 📊 Customer Retention Risk Analysis | Data Analytics Project (Python)
 
 Analyze telecom customer churn using Python, feature engineering, and data visualization to uncover the key factors that influence customer retention.
 
